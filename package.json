@@ -43,6 +43,6 @@
   },
 
   "devDependencies": {
-    "eslint": "^5.11.1"
+    "eslint": "^10.4.0"
   }
 }
